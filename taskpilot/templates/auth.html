@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card narrow">
+  <h2>{{ mode }}</h2>
+  <form method="post" class="stack">
+    <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+    <label>Username <input name="username" required minlength="3"></label>
+    <label>Password <input name="password" type="password" required {% if mode == 'Register' %}minlength="8"{% endif %}></label>
+    <button>{{ mode }}</button>
+  </form>
+  {% if mode == 'Register' %}<p><a href="{{ url_for('web.login') }}">Already have an account? Log in</a></p>
+  {% else %}<p><a href="{{ url_for('web.register') }}">New here? Register</a></p>{% endif %}
+</section>
+{% endblock %}

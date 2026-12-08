@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #17212b; }
+main { max-width: 760px; margin: auto; padding: 16px; }
+header, .row, .tasks li { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+header { justify-content: space-between; }
+.card { background: #fff; border: 1px solid #dde3e9; border-radius: 10px; padding: 14px; }
+.narrow { max-width: 360px; margin: 32px auto; }
+.stack, .stack label { display: flex; flex-direction: column; gap: 8px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+.stats strong { display: block; font-size: 1.8rem; }
+progress { width: 100%; }
+input, select, button { font: inherit; padding: 8px 10px; border: 1px solid #c5ced6; border-radius: 6px; }
+button { background: #1f5fbf; border-color: #1f5fbf; color: #fff; cursor: pointer; }
+button.plain { background: #fff; color: #1f5fbf; }
+.row { margin-bottom: 12px; }
+.row input:not([type=date]):not([type=hidden]) { flex: 1; min-width: 160px; }
+.tasks { list-style: none; padding: 0; }
+.tasks li { margin-bottom: 8px; }
+.info { flex: 1; min-width: 200px; }
+.info small { display: block; margin-top: 6px; }
+.done b { text-decoration: line-through; color: #6b7885; }
+.tag { padding: 2px 8px; border-radius: 99px; background: #e4e9ee; }
+.tag.High { background: #fde2e1; } .tag.Medium { background: #fff0cc; } .tag.Low { background: #dff3e3; }
+.flash { background: #fff0cc; padding: 10px; border-radius: 6px; }
