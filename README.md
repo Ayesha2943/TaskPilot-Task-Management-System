@@ -3,8 +3,8 @@
 **Evidence-based resume and GitHub skill matching.**
 Most resume matchers compare a resume to a job description and stop. ProofHire AI also checks whether a candidate's public GitHub repositories contain evidence for the skills they claim.
 
-![ProofHire AI result page](docs/images/app-result.png)
-*Screenshot using a made-up sample resume and job description.*
+<img width="1280" height="1500" alt="app-result" src="https://github.com/user-attachments/assets/6741da0a-5134-46fe-a1b9-152bc6629d75" />
+
 
 ## What it does
 - Reads a text-based **PDF resume** and extracts skills from a fixed skill list.
