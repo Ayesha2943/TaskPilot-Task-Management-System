@@ -25,7 +25,8 @@ Most resume matchers compare a resume to a job description and stop. ProofHire A
 If GitHub is not analysed, that component is left out and the other weights are rescaled. **The weights are starting guesses and have not been validated.**
 
 ## Architecture
-![Architecture](docs/images/architecture.png)
+<img width="1221" height="526" alt="architecture" src="https://github.com/user-attachments/assets/075fabd4-4cb6-41de-b160-31bbdf9ee180" />
+
 
 ```
 frontend/   Streamlit interface
